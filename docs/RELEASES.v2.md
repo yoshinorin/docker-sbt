@@ -16,3 +16,4 @@
 |v2.0.11-scala3.9.0jdk25|Ubuntu(resolute)|eclipse-temurin:25.0.5.1_2-jdk|3.9.0|2.0.11|
 |v2.0.12-scala3.9.0jdk25|Ubuntu(resolute)|eclipse-temurin:25.0.5.1_2-jdk|3.9.0|2.0.12|
 |v2.1.0-scala3.9.0jdk25|Ubuntu(resolute)|eclipse-temurin:25.0.5.1_2-jdk|3.9.0|2.1.0|
+|v2.1.1-scala3.9.0jdk25|Ubuntu(resolute)|eclipse-temurin:25.0.5.1_2-jdk|3.9.0|2.1.1|
