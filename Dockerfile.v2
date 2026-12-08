@@ -3,8 +3,8 @@ FROM ghcr.io/yoshinorin/docker-scala:v3.9.0-25.0.5.1_2-jdk-resolute@sha256:46283
 
 LABEL org.opencontainers.image.authors="yoshinorin"
 
-ENV SBT_VERSION=2.1.1 \
-    SBT_SHA256=54f99416b027f201d881326075bf85f20680d8c3f2b09415584829e868b34999
+ENV SBT_VERSION=2.1.2 \
+    SBT_SHA256=e6e647d04c8308507080993b0f41bed7e6a2964a3fc3482feeb52514930a8c64
 
 RUN apt update -y \
  && apt upgrade -y \
