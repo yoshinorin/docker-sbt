@@ -1,10 +1,10 @@
-# docker buildx imagetools inspect ghcr.io/yoshinorin/docker-scala:v3.9.0-25.0.4.1_1-jdk-resolute
-FROM ghcr.io/yoshinorin/docker-scala:v3.9.0-25.0.4.1_1-jdk-resolute@sha256:7d8e90bb76ab5b3ef5ce6a0032595cf0108c65f7190c37d3694568e25d12d869
+# docker buildx imagetools inspect ghcr.io/yoshinorin/docker-scala:v3.9.0-25.0.5.1_2-jdk-resolute
+FROM ghcr.io/yoshinorin/docker-scala:v3.9.0-25.0.5.1_2-jdk-resolute@sha256:4628302d1f4d11da2b9bd6eadee9695a7f70d25248de124cb1d9ad7b92f6b155
 
 LABEL org.opencontainers.image.authors="yoshinorin"
 
-ENV SBT_VERSION=2.0.10 \
-    SBT_SHA256=783fe0c278564e67fbd14ecaa9ace6b9433cf8ece0ad8f50ad436cb24622105c
+ENV SBT_VERSION=2.0.11 \
+    SBT_SHA256=d8409a244e97c3839f27c4f435f49421196c126a450d30f4cf53522d39e3c379
 
 RUN apt update -y \
  && apt upgrade -y \
